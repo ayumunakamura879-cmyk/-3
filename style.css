@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* ヘッダー全体 */
+.header {
+    position: relative;
+    width: 100%;
+    height: auto;
+    /* 好きに変えてOK */
+}
+
+/* 写真 */
+.header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 真ん中の文字 */
+.header-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+
+
+
+/* 固定戻るボタン */
+.back {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    z-index: 10;
+}
+
+/* カード */
+.cards {
+    padding-top: 16px;
+}
+
+.card {
+    display: block;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card div {
+    padding: 10px;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header {
+    position: relative;
+    height: 200px;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    color: white;
+    text-shadow: 0 0 6px black;
+}
+
+/* 固定戻るボタン */
+.back {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    z-index: 10;
+}
+
+/* カード */
+.cards {
+    padding-top: 16px;
+}
+
+.card {
+    display: block;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 45vh;
+    object-fit: cover;
+}
+
+.card div {
+    padding: 10px;
+}
